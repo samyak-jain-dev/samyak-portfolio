@@ -9,8 +9,11 @@ const ORBIT_ROW_1 = SKILLS.filter((s) => s.inOrbit && s.orbitRow === 1);
 const ORBIT_ROW_2 = SKILLS.filter((s) => s.inOrbit && s.orbitRow === 2);
 const CORE_SKILLS = SKILLS.filter((s) => s.tier === "core");
 const SUPPORTING_SKILLS = SKILLS.filter((s) => s.tier === "supporting");
+const SUPPORTING_CATEGORIES = SKILL_CATEGORIES.filter(
+  (cat) => cat === "All" || SUPPORTING_SKILLS.some((s) => s.category === cat)
+);
 
-const ROW_1_X = [110, 210, 310, 410, 510, 610, 710];
+const ROW_1_X = [135, 245, 355, 465, 575, 685];
 const ROW_2_X = [160, 260, 360, 460, 560, 660];
 
 export default function SkillsSection() {
@@ -43,7 +46,7 @@ export default function SkillsSection() {
               viewBox="0 0 820 430"
               className="w-full h-auto"
               role="img"
-              aria-label="Samyak Jain core skills hub connecting Python, TypeScript, Next.js, React, FastAPI, PostgreSQL, Gemini AI, Three.js, and Docker into a central orbital emblem"
+              aria-label="Samyak Jain core skills hub connecting Python, JavaScript, Next.js, React, FastAPI, PostgreSQL, Gemini AI, Three.js, and Docker into a central orbital emblem"
             >
               <defs>
                 <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
@@ -105,7 +108,9 @@ export default function SkillsSection() {
                     onFocus={() => setActiveOrbitSkill(skill)}
                     onClick={() => {
                       setActiveOrbitSkill(skill);
-                      setSelectedCategory(skill.category);
+                      if (SUPPORTING_SKILLS.some((s) => s.category === skill.category)) {
+                        setSelectedCategory(skill.category);
+                      }
                     }}
                   >
                     <circle
@@ -137,7 +142,9 @@ export default function SkillsSection() {
                     onFocus={() => setActiveOrbitSkill(skill)}
                     onClick={() => {
                       setActiveOrbitSkill(skill);
-                      setSelectedCategory(skill.category);
+                      if (SUPPORTING_SKILLS.some((s) => s.category === skill.category)) {
+                        setSelectedCategory(skill.category);
+                      }
                     }}
                   >
                     <circle
@@ -204,7 +211,7 @@ export default function SkillsSection() {
             </p>
           </div>
 
-          <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5">
+          <ul className="grid grid-cols-2 sm:grid-cols-3 gap-3.5">
             {CORE_SKILLS.map((skill) => (
               <li
                 key={skill.name}
@@ -242,7 +249,7 @@ export default function SkillsSection() {
               aria-label="Filter supporting tools by category"
               className="flex flex-wrap items-center gap-2"
             >
-              {SKILL_CATEGORIES.map((category) => {
+              {SUPPORTING_CATEGORIES.map((category) => {
                 const isActive = selectedCategory === category;
                 const count =
                   category === "All"

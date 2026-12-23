@@ -67,7 +67,7 @@ export default function ResumePage() {
             Summary
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-800">
-            First-year Computer Science student at {PROFILE.institution} shipping full-stack web applications, adaptive AI learning tools, and open-source contributions using Python, TypeScript, Next.js, FastAPI, PostgreSQL, and Google Gemini.
+            First-year Computer Science student at {PROFILE.institution} shipping full-stack web applications, adaptive AI learning tools, and open-source contributions using Python, JavaScript, Next.js, FastAPI, PostgreSQL, and Google Gemini.
           </p>
         </section>
 

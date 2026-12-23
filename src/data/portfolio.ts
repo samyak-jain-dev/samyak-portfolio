@@ -62,7 +62,7 @@ export const PROFILE = {
   ],
   currentLinePrefix: "First-year Computer Science student at",
   currentLineHighlight: "Newton School of Technology",
-  bio: "Exploring how technology works from the ground up and shipping full-stack web apps, adaptive AI learning systems, and open-source contributions across Python, TypeScript, Next.js, and Google Gemini.",
+  bio: "Exploring how technology works from the ground up and shipping full-stack web apps, adaptive AI learning systems, and open-source contributions across Python, JavaScript, Next.js, and Google Gemini.",
   githubAccounts: [
     {
       username: "samyak-jain-dev",
@@ -129,9 +129,8 @@ export const PARTICIPATIONS: ParticipationItem[] = [
 ];
 
 export const SKILLS: SkillItem[] = [
-  // Core Stack (10 daily production skills)
+  // Core Stack (9 daily production skills)
   { name: "Python", category: "Languages", shortCode: "Py", tier: "core", inOrbit: true, orbitRow: 1 },
-  { name: "TypeScript", category: "Languages", shortCode: "TS", tier: "core", inOrbit: true, orbitRow: 1 },
   { name: "JavaScript", category: "Languages", shortCode: "JS", tier: "core", inOrbit: true, orbitRow: 1 },
   { name: "Next.js 15", category: "Frontend & 3D", shortCode: "Nx", tier: "core", inOrbit: true, orbitRow: 1 },
   { name: "React 19", category: "Frontend & 3D", shortCode: "Re", tier: "core", inOrbit: true, orbitRow: 1 },
@@ -141,15 +140,10 @@ export const SKILLS: SkillItem[] = [
   { name: "PostgreSQL", category: "Backend & Data", shortCode: "PG", tier: "core", inOrbit: true, orbitRow: 2 },
   { name: "Git & GitHub", category: "Tools & APIs", shortCode: "Gh", tier: "core", inOrbit: true, orbitRow: 2 },
 
-  // Supporting & Explored Tools (30 verified across projects)
+  // Supporting & Explored Tools (26 verified across projects)
   { name: "Prisma ORM", category: "Backend & Data", shortCode: "Pr", tier: "supporting", inOrbit: true, orbitRow: 2 },
   { name: "Three.js", category: "Frontend & 3D", shortCode: "3D", tier: "supporting", inOrbit: true, orbitRow: 2 },
   { name: "Docker", category: "Tools & APIs", shortCode: "Dk", tier: "supporting", inOrbit: true, orbitRow: 2 },
-
-  { name: "Dart", category: "Languages", shortCode: "Dt", tier: "supporting" },
-  { name: "HTML5", category: "Languages", shortCode: "H5", tier: "supporting" },
-  { name: "CSS3", category: "Languages", shortCode: "C3", tier: "supporting" },
-  { name: "SQL", category: "Languages", shortCode: "SQ", tier: "supporting" },
 
   { name: "Vite", category: "Frontend & 3D", shortCode: "Vt", tier: "supporting" },
   { name: "Framer Motion", category: "Frontend & 3D", shortCode: "FM", tier: "supporting" },

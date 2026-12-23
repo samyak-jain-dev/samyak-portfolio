@@ -6,7 +6,7 @@ Live site: https://samyak-jain-portfolio-six.vercel.app
 
 ## Features
 
-- Portfolio home (`/`): hero introduction, hackathon and open-source participation cards, categorized 40-skill matrix with orbit view, featured live projects, secondary engineering builds, and GitHub profile link.
+- Portfolio home (`/`): hero introduction, hackathon and open-source participation cards, categorized 35-skill matrix (Python and JavaScript under Languages) with orbit view, featured live projects, secondary engineering builds, and GitHub profile link.
 - Printable resume (`/resume`): single-page, ATS-friendly layout with a print/save-as-PDF button driven by the same structured data in `src/data/portfolio.ts`.
 - Grounded AI assistant (`/api/ask`): slide-over drawer where visitors and recruiters can ask questions about skills, deployed projects, and participation. Responses are constrained to verified portfolio data and use server-side multi-model failover through `@google/genai` (`gemini-4-hydrogen` -> `gemini-3.5-flash-lite` -> `gemini-4-argon` -> `gemini-4-neon`).
 
