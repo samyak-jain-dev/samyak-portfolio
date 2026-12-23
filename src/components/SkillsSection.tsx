@@ -207,11 +207,11 @@ export default function SkillsSection() {
               </h3>
             </div>
             <p className="text-xs sm:text-sm text-white/70">
-              Languages, frameworks, and AI tools I build with every day.
+              Core languages I build with every day.
             </p>
           </div>
 
-          <ul className="grid grid-cols-2 sm:grid-cols-3 gap-3.5">
+          <ul className="grid grid-cols-2 gap-3.5">
             {CORE_SKILLS.map((skill) => (
               <li
                 key={skill.name}

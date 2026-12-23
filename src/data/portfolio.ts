@@ -131,18 +131,18 @@ export const PARTICIPATIONS: ParticipationItem[] = [
 ];
 
 export const SKILLS: SkillItem[] = [
-  // Core Stack (9 daily production skills)
+  // Core Stack (2 daily production languages)
   { name: "Python", category: "Languages", shortCode: "Py", tier: "core", inOrbit: true, orbitRow: 1 },
   { name: "JavaScript", category: "Languages", shortCode: "JS", tier: "core", inOrbit: true, orbitRow: 1 },
-  { name: "Next.js 15", category: "Frontend & 3D", shortCode: "Nx", tier: "core", inOrbit: true, orbitRow: 1 },
-  { name: "React 19", category: "Frontend & 3D", shortCode: "Re", tier: "core", inOrbit: true, orbitRow: 1 },
-  { name: "Tailwind CSS", category: "Frontend & 3D", shortCode: "Tw", tier: "core", inOrbit: true, orbitRow: 1 },
-  { name: "Google Gemini AI", category: "AI & LLMs", shortCode: "AI", tier: "core", inOrbit: true, orbitRow: 1 },
-  { name: "FastAPI", category: "Backend & Data", shortCode: "FA", tier: "core", inOrbit: true, orbitRow: 2 },
-  { name: "PostgreSQL", category: "Backend & Data", shortCode: "PG", tier: "core", inOrbit: true, orbitRow: 2 },
-  { name: "Git & GitHub", category: "Tools & APIs", shortCode: "Gh", tier: "core", inOrbit: true, orbitRow: 2 },
 
-  // Supporting & Explored Tools (26 verified across projects)
+  // Supporting & Explored Tools (33 verified across projects)
+  { name: "Next.js 15", category: "Frontend & 3D", shortCode: "Nx", tier: "supporting", inOrbit: true, orbitRow: 1 },
+  { name: "React 19", category: "Frontend & 3D", shortCode: "Re", tier: "supporting", inOrbit: true, orbitRow: 1 },
+  { name: "Tailwind CSS", category: "Frontend & 3D", shortCode: "Tw", tier: "supporting", inOrbit: true, orbitRow: 1 },
+  { name: "Google Gemini AI", category: "AI & LLMs", shortCode: "AI", tier: "supporting", inOrbit: true, orbitRow: 1 },
+  { name: "FastAPI", category: "Backend & Data", shortCode: "FA", tier: "supporting", inOrbit: true, orbitRow: 2 },
+  { name: "PostgreSQL", category: "Backend & Data", shortCode: "PG", tier: "supporting", inOrbit: true, orbitRow: 2 },
+  { name: "Git & GitHub", category: "Tools & APIs", shortCode: "Gh", tier: "supporting", inOrbit: true, orbitRow: 2 },
   { name: "Prisma ORM", category: "Backend & Data", shortCode: "Pr", tier: "supporting", inOrbit: true, orbitRow: 2 },
   { name: "Three.js", category: "Frontend & 3D", shortCode: "3D", tier: "supporting", inOrbit: true, orbitRow: 2 },
   { name: "Docker", category: "Tools & APIs", shortCode: "Dk", tier: "supporting", inOrbit: true, orbitRow: 2 },
