@@ -12,8 +12,9 @@ Live site: https://samyak-jain-portfolio-six.vercel.app
 
 ## Featured Projects
 
-| Project | Description | Live URL |
+| Project | Description | Link |
 | --- | --- | --- |
+| Clear Air Window | Campus cricket winter smog decision dashboard for Delhi NCR with official Indian CPCB NAQI classification, interactive AQI heatmaps, 24 to 48 hour ML forecasting, and AI Captain's Briefing on AWS Lambda, DynamoDB, EventBridge, and Amplify. | https://github.com/samyak-jain-dev/clear-air-window |
 | SkillGapAI | Career intelligence platform with resume ingestion, ATS benchmark radar, and resume studio (Next.js 15, Prisma, PostgreSQL, Gemini AI). | https://skill-gap-analyzer-eight-ashen.vercel.app |
 | LLM Pipeline Explorer | Interactive teaching app visualizing tokenization, embeddings, attention layers, and token generation. | https://llm-pipeline-explorer-eta-five.vercel.app |
 | Food with Health | Nutrition and everyday wellness web app deployed on Vercel. | https://new-beginning-wheat.vercel.app |

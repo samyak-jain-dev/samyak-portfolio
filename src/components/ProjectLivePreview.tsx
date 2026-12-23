@@ -23,12 +23,77 @@ export default function ProjectLivePreview({
           {domain}
         </span>
         <span className="text-[10px] font-semibold uppercase tracking-wider text-emerald-300">
-          Public
+          {project.badgeLabel ?? "Public"}
         </span>
       </div>
 
       {/* Faithful Real-App Visual Preview (Zero Cross-Origin Iframe Bugs) */}
       <div className="relative aspect-[16/10] w-full overflow-hidden">
+        {project.id === "clear-air-window" && (
+          <div
+            className={`w-full h-full bg-[#09131f] text-white p-5 sm:p-6 flex flex-col justify-between ${safeEdge}`}
+          >
+            {/* Mini App Header */}
+            <div className="flex items-center justify-between text-[11px] border-b border-sky-400/15 pb-2.5">
+              <span className="font-bold text-white flex items-center gap-1.5">
+                <span className="w-2.5 h-2.5 rounded-full bg-sky-400 inline-block" />
+                Clear Air Window
+              </span>
+              <span className="rounded-full bg-sky-500/20 border border-sky-400/35 px-2.5 py-0.5 text-[10px] font-semibold text-sky-200">
+                Delhi NCR &bull; CPCB NAQI
+              </span>
+            </div>
+
+            {/* Dashboard Split matching Clear Air Window architecture */}
+            <div className="grid grid-cols-12 gap-3 items-center my-auto">
+              <div className="col-span-7 space-y-2">
+                <span className="inline-block rounded-full border border-emerald-400/35 bg-emerald-950/60 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-emerald-300">
+                  AWS Serverless AQI Dashboard
+                </span>
+                <p className="text-sm sm:text-base font-bold leading-tight text-white">
+                  Campus Cricket Winter Smog Decision Engine
+                </p>
+                <div className="grid grid-cols-3 gap-1 pt-0.5">
+                  {[
+                    { band: "Good", color: "bg-emerald-500/20 text-emerald-300 border-emerald-500/35" },
+                    { band: "Moderate", color: "bg-amber-500/20 text-amber-200 border-amber-500/35" },
+                    { band: "Severe", color: "bg-rose-500/20 text-rose-200 border-rose-500/35" },
+                  ].map((item) => (
+                    <span
+                      key={item.band}
+                      className={`rounded border px-1.5 py-0.5 text-center text-[9px] font-semibold ${item.color}`}
+                    >
+                      {item.band}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="col-span-5 rounded-xl border border-sky-400/20 bg-slate-900/90 p-3 space-y-2">
+                <span className="inline-block rounded bg-sky-500/20 border border-sky-400/40 px-1.5 py-0.5 text-[9px] font-medium text-sky-200">
+                  AR-24 ML Forecast
+                </span>
+                <div className="space-y-1 text-[9px] text-slate-300">
+                  <div className="flex items-center justify-between rounded bg-slate-950 px-2 py-1 border border-white/10">
+                    <span>Horizon</span>
+                    <span className="font-semibold text-white">24-48h</span>
+                  </div>
+                  <div className="flex items-center justify-between rounded bg-slate-950 px-2 py-1 border border-white/10">
+                    <span>Coverage</span>
+                    <span className="font-semibold text-sky-300">3 Grounds + 6 NCR</span>
+                  </div>
+                </div>
+                <p className="text-[9px] text-emerald-300 text-right">AI Captain&apos;s Briefing</p>
+              </div>
+            </div>
+
+            <div className="flex items-center justify-between text-[10px] text-slate-400 border-t border-sky-400/15 pt-2">
+              <span>Lambda &bull; DynamoDB &bull; EventBridge &bull; Amplify</span>
+              <span className="text-sky-300 font-medium">View on GitHub &rarr;</span>
+            </div>
+          </div>
+        )}
+
         {project.id === "skillgap-ai" && (
           <div
             className={`w-full h-full bg-[#070b1a] text-white p-5 sm:p-6 flex flex-col justify-between ${safeEdge}`}

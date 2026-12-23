@@ -18,6 +18,8 @@ export interface ProjectItem {
   subtitle: string;
   description: string;
   liveUrl: string;
+  ctaLabel?: string;
+  badgeLabel?: string;
   screenshotSrc: string;
   screenshotAlt: string;
   tags: string[];
@@ -183,6 +185,22 @@ export const SKILL_CATEGORIES = [
 ] as const;
 
 export const FEATURED_PROJECTS: ProjectItem[] = [
+  {
+    id: "clear-air-window",
+    eyebrow: "Featured AWS Serverless Project",
+    title: "Clear Air Window",
+    subtitle: "Campus Cricket Winter Smog Decision Dashboard",
+    description:
+      "A full-stack air-quality decision dashboard for Delhi NCR campus cricket during winter smog, combining official Indian CPCB NAQI 6-band classification, interactive campus and NCR AQI heatmaps, 24 to 48 hour Ridge autoregressive ML forecasting, threshold and spike alerts, and an AI Captain's Briefing on AWS Lambda, DynamoDB, EventBridge, and Amplify.",
+    liveUrl: "https://github.com/samyak-jain-dev/clear-air-window",
+    ctaLabel: "View on GitHub",
+    badgeLabel: "GitHub",
+    screenshotSrc: "/projects/clear-air-window.jpg",
+    screenshotAlt: "Clear Air Window dashboard showing Indian CPCB NAQI bands, Delhi NCR heatmap, and 24-48h ML forecast",
+    tags: ["AWS Lambda", "DynamoDB", "EventBridge", "Amplify", "ML Forecast", "Gemini AI", "Open-Meteo", "WAQI"],
+    accentColor: "#38bdf8",
+    highlights: ["Indian CPCB NAQI (6 Bands)", "24-48h ML Forecast", "AWS Serverless"],
+  },
   {
     id: "skillgap-ai",
     eyebrow: "Featured Live Website",

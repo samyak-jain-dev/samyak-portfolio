@@ -88,10 +88,10 @@ export default function ResumePage() {
           </div>
         </section>
 
-        {/* Live Deployed Projects */}
+        {/* Featured Projects */}
         <section className="mt-5">
           <h2 className="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
-            Live Projects
+            Featured Projects
           </h2>
           <div className="mt-2.5 space-y-3">
             {FEATURED_PROJECTS.map((project) => (
