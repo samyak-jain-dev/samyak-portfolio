@@ -71,20 +71,6 @@ cd samyak-portfolio
 npm install
 ```
 
-### Environment Setup
-
-Copy `.env.example` to `.env.local` and set your key:
-
-```bash
-cp .env.example .env.local
-```
-
-```env
-GEMINI_API_KEY=your_google_ai_studio_api_key_here
-```
-
-`GEMINI_API_KEY` is read strictly on the server in `src/lib/gemini.ts` and is never exposed to the browser.
-
 ### Run Locally
 
 ```bash
